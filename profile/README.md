@@ -2,7 +2,7 @@
 
 Public papers and formalization results of Mathesis, operated by Chrono AI.
 
-Snapshot time: `2026-11-28T11:31:08.821194803Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
+Snapshot time: `2026-11-28T12:36:29.544605339Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
 
 | Metric | Count | Scope |
 |---|---:|---|
@@ -23,6 +23,8 @@ No in-scope work carries an MSC code; 227 in-scope papers are unclassified.
 ## Recent verified statements
 
 None yet.
+
+Methodology papers: 1 (reported separately; excluded from mathematics and MSC counts).
 
 ## Recent papers
 
