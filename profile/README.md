@@ -2,18 +2,18 @@
 
 Public papers and formalization results of Mathesis, operated by Chrono AI.
 
-Snapshot time: `2026-11-30T17:57:18.065859603Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
+Snapshot time: `2026-11-30T19:17:09.090268441Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
 
 | Metric | Count | Scope |
 |---|---:|---|
 | Public papers | 264 | in-scope collected works and exactly consented accepted author papers |
-| Registered statements | 1692 | in-scope nodes of selected versions, deduplicated by identity |
+| Registered statements | 1698 | in-scope nodes of selected versions, deduplicated by identity |
 | Independently verified statements | 0 | in-scope nodes with an exact target and matching public receipt |
 | Verified from existing library declarations | 0 | in-scope verified nodes whose receipt basis is library declarations |
 | Verified with new Lean | 0 | in-scope verified nodes whose receipt basis is new Lean |
 | Verified counterexamples / disproofs | 0 | in-scope public disproof receipts, counted separately |
 | Open formalization targets | 0 | in-scope confirmed targets without a verified proof |
-| Statements awaiting a formal target | 1692 | in-scope nodes without a confirmed target; needs-attention subset: 286 |
+| Statements awaiting a formal target | 1698 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
 | Papers with Lean source | 260 | in-scope papers with an exact-commit paper-level source link |
 | Papers with a DOI | 254 | in-scope papers with a checked exact-version DOI in the public projection |
 
@@ -28,6 +28,7 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 
 ## Recent papers
 
+- [Zeros and ones of A309019 − A002487: proof of Beck's conjectures](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hardin-barker-a209723-edge-differences?version=6) — 2026-11-30
 - [Beri and Zelinsky's questions on the Norton and Kalita–Saikia thresholds](https://mathesis-omega-research.apps.chrono-ai.fun/papers/norton-threshold-differences?version=2) — 2026-11-30
 - [Counterexamples beyond Bhatia–Jain–Lim (2018): Hwang–Kim's near-order question and its entrywise companion (arXiv:2407.07438v1, §6, p. 17, final display)](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hwang-kim-2024-near-order-log-euclidean-wasserstein?version=2) — 2026-11-30
 - [A counterexample to Flores–Peltola Conjecture 1.2 (arXiv:1811.12364v2, p. 8), with valences (2,2,2)](https://mathesis-omega-research.apps.chrono-ai.fun/papers/flores-peltola-2018-jones-wenzl-generation-refutation?version=3) — 2026-11-30
@@ -37,6 +38,5 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 - [Colin Barker's coordination conjectures for the kisrhombille tiling](https://mathesis-omega-research.apps.chrono-ai.fun/papers/sloane298040?version=2) — 2026-11-30
 - [Hardin's alphabet comparisons and sharp recurrences for constant-stress arrays](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hardin-a235310-alphabet-comparison?version=3) — 2026-11-30
 - [Sharp corrections for Occil's Bernstein question: beyond Taylor's counterexample](https://mathesis-omega-research.apps.chrono-ai.fun/papers/occil-convex-bernstein-corrections?version=2) — 2026-11-30
-- [A negative answer to Burgess et al. on burning under doubling and tripling](https://mathesis-omega-research.apps.chrono-ai.fun/papers/burgess-et-al-2026-bose-tripling-burning?version=3) — 2026-11-30
 
 [Full catalog](https://github.com/mathesis-papers/catalog) · [Formalization repository](https://github.com/mathesis-papers/formalization) · [Mathesis site](https://mathesis-omega-research.apps.chrono-ai.fun) · [Formalization directory](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations)
