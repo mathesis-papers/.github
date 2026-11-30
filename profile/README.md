@@ -2,23 +2,23 @@
 
 Public papers and formalization results of Mathesis, operated by Chrono AI.
 
-Snapshot time: `2026-11-30T06:57:15.92173831Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
+Snapshot time: `2026-11-30T08:54:40.372377207Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
 
 | Metric | Count | Scope |
 |---|---:|---|
-| Public papers | 257 | in-scope collected works and exactly consented accepted author papers |
-| Registered statements | 1651 | in-scope nodes of selected versions, deduplicated by identity |
+| Public papers | 259 | in-scope collected works and exactly consented accepted author papers |
+| Registered statements | 1661 | in-scope nodes of selected versions, deduplicated by identity |
 | Independently verified statements | 0 | in-scope nodes with an exact target and matching public receipt |
 | Verified from existing library declarations | 0 | in-scope verified nodes whose receipt basis is library declarations |
 | Verified with new Lean | 0 | in-scope verified nodes whose receipt basis is new Lean |
 | Verified counterexamples / disproofs | 0 | in-scope public disproof receipts, counted separately |
 | Open formalization targets | 0 | in-scope confirmed targets without a verified proof |
-| Statements awaiting a formal target | 1651 | in-scope nodes without a confirmed target; needs-attention subset: 286 |
-| Papers with Lean source | 253 | in-scope papers with an exact-commit paper-level source link |
-| Papers with a DOI | 246 | in-scope papers with a checked exact-version DOI in the public projection |
+| Statements awaiting a formal target | 1661 | in-scope nodes without a confirmed target; needs-attention subset: 286 |
+| Papers with Lean source | 255 | in-scope papers with an exact-commit paper-level source link |
+| Papers with a DOI | 248 | in-scope papers with a checked exact-version DOI in the public projection |
 
 
-No in-scope work carries an MSC code; 257 in-scope papers are unclassified.
+No in-scope work carries an MSC code; 259 in-scope papers are unclassified.
 
 ## Recent verified statements
 
@@ -28,6 +28,8 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 
 ## Recent papers
 
+- [Yin's finite polygamma majorization conjecture: a direct Gao–Yang–Tian specialization and a unique-minimum theorem](https://mathesis-omega-research.apps.chrono-ai.fun/papers/yin-polygamma-majorization-refutation?version=3) — 2026-11-30
+- [Colin Barker's coordination conjectures for the kisrhombille tiling](https://mathesis-omega-research.apps.chrono-ai.fun/papers/sloane298040?version=2) — 2026-11-30
 - [Hardin's alphabet comparisons and sharp recurrences for constant-stress arrays](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hardin-a235310-alphabet-comparison?version=3) — 2026-11-30
 - [Sharp corrections for Occil's Bernstein question: beyond Taylor's counterexample](https://mathesis-omega-research.apps.chrono-ai.fun/papers/occil-convex-bernstein-corrections?version=2) — 2026-11-30
 - [A negative answer to Burgess et al. on burning under doubling and tripling](https://mathesis-omega-research.apps.chrono-ai.fun/papers/burgess-et-al-2026-bose-tripling-burning?version=3) — 2026-11-30
@@ -36,7 +38,5 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 - [The first odd count in Mandal and Neetu's dicyclic subset parity question: extending Neetu, Shetty and Shankar](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mandal-neetu-dicyclic-question-63-refutation?version=2) — 2026-11-29
 - [The density of Zelinsky's radical-component set](https://mathesis-omega-research.apps.chrono-ai.fun/papers/zelinsky-2026-radical-component-density?version=2) — 2026-11-29
 - [A direct proof and extensions of Hanna's floor-product root limit](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hanna-a075885?version=2) — 2026-11-29
-- [Hardin's five-column arrays: the empirical recurrence and Barker's generating function](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hardin203980?version=2) — 2026-11-29
-- [Hardin's recurrence for six-row antidiagonal arrays](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hardin233261-antidiagonal-recurrence?version=2) — 2026-11-29
 
 [Full catalog](https://github.com/mathesis-papers/catalog) · [Formalization repository](https://github.com/mathesis-papers/formalization) · [Mathesis site](https://mathesis-omega-research.apps.chrono-ai.fun) · [Formalization directory](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations)
