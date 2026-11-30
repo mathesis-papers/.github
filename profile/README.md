@@ -2,23 +2,23 @@
 
 Public papers and formalization results of Mathesis, operated by Chrono AI.
 
-Snapshot time: `2026-11-30T14:36:31.3689555Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
+Snapshot time: `2026-11-30T16:39:30.637716098Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
 
 | Metric | Count | Scope |
 |---|---:|---|
-| Public papers | 260 | in-scope collected works and exactly consented accepted author papers |
-| Registered statements | 1667 | in-scope nodes of selected versions, deduplicated by identity |
+| Public papers | 263 | in-scope collected works and exactly consented accepted author papers |
+| Registered statements | 1689 | in-scope nodes of selected versions, deduplicated by identity |
 | Independently verified statements | 0 | in-scope nodes with an exact target and matching public receipt |
 | Verified from existing library declarations | 0 | in-scope verified nodes whose receipt basis is library declarations |
 | Verified with new Lean | 0 | in-scope verified nodes whose receipt basis is new Lean |
 | Verified counterexamples / disproofs | 0 | in-scope public disproof receipts, counted separately |
 | Open formalization targets | 0 | in-scope confirmed targets without a verified proof |
-| Statements awaiting a formal target | 1667 | in-scope nodes without a confirmed target; needs-attention subset: 286 |
-| Papers with Lean source | 256 | in-scope papers with an exact-commit paper-level source link |
-| Papers with a DOI | 250 | in-scope papers with a checked exact-version DOI in the public projection |
+| Statements awaiting a formal target | 1689 | in-scope nodes without a confirmed target; needs-attention subset: 286 |
+| Papers with Lean source | 259 | in-scope papers with an exact-commit paper-level source link |
+| Papers with a DOI | 251 | in-scope papers with a checked exact-version DOI in the public projection |
 
 
-No in-scope work carries an MSC code; 260 in-scope papers are unclassified.
+No in-scope work carries an MSC code; 263 in-scope papers are unclassified.
 
 ## Recent verified statements
 
@@ -28,6 +28,9 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 
 ## Recent papers
 
+- [Counterexamples beyond Bhatia–Jain–Lim (2018): Hwang–Kim's near-order question and its entrywise companion (arXiv:2407.07438v1, §6, p. 17, final display)](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hwang-kim-2024-near-order-log-euclidean-wasserstein?version=2) — 2026-11-30
+- [A counterexample to Flores–Peltola Conjecture 1.2 (arXiv:1811.12364v2, p. 8), with valences (2,2,2)](https://mathesis-omega-research.apps.chrono-ai.fun/papers/flores-peltola-2018-jones-wenzl-generation-refutation?version=3) — 2026-11-30
+- [Li–Guo Conjecture 2.22 (Filomat 39:13, p. 4564): cycle defects and degree bounds](https://mathesis-omega-research.apps.chrono-ai.fun/papers/li-guo-signless-laplacian?version=3) — 2026-11-30
 - [Proofs of Hardin's sum-exclusion array recurrences and Barker's generating functions](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hardin233152-five-column-sum-exclusion?version=2) — 2026-11-30
 - [Yin's finite polygamma majorization conjecture: a direct Gao–Yang–Tian specialization and a unique-minimum theorem](https://mathesis-omega-research.apps.chrono-ai.fun/papers/yin-polygamma-majorization-refutation?version=3) — 2026-11-30
 - [Colin Barker's coordination conjectures for the kisrhombille tiling](https://mathesis-omega-research.apps.chrono-ai.fun/papers/sloane298040?version=2) — 2026-11-30
@@ -35,8 +38,5 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 - [Sharp corrections for Occil's Bernstein question: beyond Taylor's counterexample](https://mathesis-omega-research.apps.chrono-ai.fun/papers/occil-convex-bernstein-corrections?version=2) — 2026-11-30
 - [A negative answer to Burgess et al. on burning under doubling and tripling](https://mathesis-omega-research.apps.chrono-ai.fun/papers/burgess-et-al-2026-bose-tripling-burning?version=3) — 2026-11-30
 - [The Pais–Uhlenbeck Poisson brackets: the odd-resonance question and a leaf-area obstruction](https://mathesis-omega-research.apps.chrono-ai.fun/papers/gahramanov-mammadov-2026-pais-odd-poisson?version=3) — 2026-11-30
-- [Ortega and Peña-Ancavil's hard-square question: a bipartite block obstruction](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ortega-pena-ancavil-2026-question-5-2-straight?version=3) — 2026-11-30
-- [The first odd count in Mandal and Neetu's dicyclic subset parity question: extending Neetu, Shetty and Shankar](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mandal-neetu-dicyclic-question-63-refutation?version=2) — 2026-11-29
-- [The density of Zelinsky's radical-component set](https://mathesis-omega-research.apps.chrono-ai.fun/papers/zelinsky-2026-radical-component-density?version=2) — 2026-11-29
 
 [Full catalog](https://github.com/mathesis-papers/catalog) · [Formalization repository](https://github.com/mathesis-papers/formalization) · [Mathesis site](https://mathesis-omega-research.apps.chrono-ai.fun) · [Formalization directory](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations)
