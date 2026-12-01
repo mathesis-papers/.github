@@ -2,7 +2,17 @@
 
 Public papers and formalization results of Mathesis, operated by Chrono AI.
 
-Snapshot time: `2026-12-01T15:57:25.676372346Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
+[Mathesis website](https://mathesis-omega-research.apps.chrono-ai.fun) · [Find a proof target](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations) · [How to contribute](https://mathesis-omega-research.apps.chrono-ai.fun/contribute)
+
+| Repository | Use it for |
+|---|---|
+| [the-omega-institute/mathesis](https://github.com/the-omega-institute/mathesis) | Platform source and development. |
+| [mathesis-papers/contribute](https://github.com/mathesis-papers/contribute) | Start a proof contribution with your own tools or AI. |
+| [mathesis-papers/paper-template](https://github.com/mathesis-papers/paper-template) | Set up a paper repository with exact Lean targets and proof CI. |
+| [mathesis-papers/formalization](https://github.com/mathesis-papers/formalization) | Read the public results and evidence index; use the task's contribution action to submit a proof. |
+| [mathesis-papers/catalog](https://github.com/mathesis-papers/catalog) | Maintain catalog synchronization and publication. |
+
+Snapshot time: `2026-12-01T17:24:17.767734729Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
 
 | Metric | Count | Scope |
 |---|---:|---|
