@@ -12,7 +12,7 @@ Public papers and formalization results of Mathesis, operated by Chrono AI.
 | [mathesis-papers/formalization](https://github.com/mathesis-papers/formalization) | Read the public results and evidence index; use the task's contribution action to submit a proof. |
 | [mathesis-papers/catalog](https://github.com/mathesis-papers/catalog) | Maintain catalog synchronization and publication. |
 
-Snapshot time: `2026-12-02T02:03:29.282193676Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
+Snapshot time: `2026-12-02T03:17:39.773614926Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
 
 | Metric | Count | Scope |
 |---|---:|---|
