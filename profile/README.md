@@ -7,12 +7,12 @@ Public papers and formalization results of Mathesis, operated by Chrono AI.
 | Repository | Use it for |
 |---|---|
 | [the-omega-institute/mathesis](https://github.com/the-omega-institute/mathesis) | Platform source and development. |
-| [mathesis-papers/contribute](https://github.com/mathesis-papers/contribute) | Start a proof contribution with your own tools or AI. |
-| [mathesis-papers/paper-template](https://github.com/mathesis-papers/paper-template) | Set up a paper repository with exact Lean targets and proof CI. |
-| [mathesis-papers/formalization](https://github.com/mathesis-papers/formalization) | Read the public results and evidence index; use the task's contribution action to submit a proof. |
-| [mathesis-papers/catalog](https://github.com/mathesis-papers/catalog) | Maintain catalog synchronization and publication. |
+| [the-omega-institute/mathesis-contribute](https://github.com/the-omega-institute/mathesis-contribute) | Start a proof contribution with your own tools or AI. |
+| [the-omega-institute/mathesis-paper-template](https://github.com/the-omega-institute/mathesis-paper-template) | Set up a paper repository with exact Lean targets and proof CI. |
+| [the-omega-institute/mathesis-formalization](https://github.com/the-omega-institute/mathesis-formalization) | Read the public results and evidence index; use the task's contribution action to submit a proof. |
+| [the-omega-institute/mathesis-catalog](https://github.com/the-omega-institute/mathesis-catalog) | Maintain catalog synchronization and publication. |
 
-Snapshot time: `2026-12-03T06:41:12.940622393Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
+Snapshot time: `2026-12-03T09:51:39.834007477Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
 
 | Metric | Count | Scope |
 |---|---:|---|
@@ -49,4 +49,4 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 - [Li–Guo Conjecture 2.22 (Filomat 39:13, p. 4564): cycle defects and degree bounds](https://mathesis-omega-research.apps.chrono-ai.fun/papers/li-guo-signless-laplacian?version=3) — 2026-11-30
 - [Proofs of Hardin's sum-exclusion array recurrences and Barker's generating functions](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hardin233152-five-column-sum-exclusion?version=2) — 2026-11-30
 
-[Full catalog](https://github.com/mathesis-papers/catalog) · [Formalization repository](https://github.com/mathesis-papers/formalization) · [Mathesis site](https://mathesis-omega-research.apps.chrono-ai.fun) · [Formalization directory](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations)
+[Full catalog](https://github.com/the-omega-institute/mathesis-catalog) · [Formalization repository](https://github.com/the-omega-institute/mathesis-formalization) · [Mathesis site](https://mathesis-omega-research.apps.chrono-ai.fun) · [Formalization directory](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations)
