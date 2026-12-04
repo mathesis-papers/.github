@@ -12,23 +12,23 @@ Public papers and formalization results of Mathesis, operated by Chrono AI.
 | [the-omega-institute/mathesis-formalization](https://github.com/the-omega-institute/mathesis-formalization) | Read the public results and evidence index; use the task's contribution action to submit a proof. |
 | [the-omega-institute/mathesis-catalog](https://github.com/the-omega-institute/mathesis-catalog) | Maintain catalog synchronization and publication. |
 
-Snapshot time: `2026-12-04T07:31:56.775918807Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
+Snapshot time: `2026-12-04T12:29:12.116976886Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
 
 | Metric | Count | Scope |
 |---|---:|---|
-| Public papers | 271 | in-scope collected works and exactly consented accepted author papers |
-| Registered statements | 1719 | in-scope nodes of selected versions, deduplicated by identity |
+| Public papers | 272 | in-scope collected works and exactly consented accepted author papers |
+| Registered statements | 1722 | in-scope nodes of selected versions, deduplicated by identity |
 | Independently verified statements | 0 | in-scope nodes with an exact target and matching public receipt |
 | Verified from existing library declarations | 0 | in-scope verified nodes whose receipt basis is library declarations |
 | Verified with new Lean | 0 | in-scope verified nodes whose receipt basis is new Lean |
 | Verified counterexamples / disproofs | 0 | in-scope public disproof receipts, counted separately |
 | Open formalization targets | 0 | in-scope confirmed targets without a verified proof |
-| Statements awaiting a formal target | 1719 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
-| Papers with Lean source | 267 | in-scope papers with an exact-commit paper-level source link |
+| Statements awaiting a formal target | 1722 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
+| Papers with Lean source | 268 | in-scope papers with an exact-commit paper-level source link |
 | Papers with a DOI | 271 | in-scope papers with a checked exact-version DOI in the public projection |
 
 
-No in-scope work carries an MSC code; 271 in-scope papers are unclassified.
+No in-scope work carries an MSC code; 272 in-scope papers are unclassified.
 
 ## Recent verified statements
 
@@ -38,6 +38,7 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 
 ## Recent papers
 
+- [Counterexamples to the slope-one digraph Laplacian spread conjecture of Barrett, Cameron, Evans, Hall and Kempton](https://mathesis-omega-research.apps.chrono-ai.fun/papers/op-bce20?version=2) — 2026-12-04
 - [A negative answer to Larotonda and Rey's norming-commutation question](https://mathesis-omega-research.apps.chrono-ai.fun/papers/larotonda-rey-problem-3-13?version=2) — 2026-12-03
 - [A negative answer to Jon Lee's Latin-square-type question for symmetric rank-threshold graphs](https://mathesis-omega-research.apps.chrono-ai.fun/papers/lee-2026-symmetric-rank-threshold-latin-square-type?version=2) — 2026-12-03
 - [Sharp bounds for a tabulated counterexample to the Przytycki–Silvero four-braid conjecture](https://mathesis-omega-research.apps.chrono-ai.fun/papers/przytycki-silvero-2024-four-braid-extreme-khovanov?version=2) — 2026-12-03
@@ -47,6 +48,5 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 - [A sharp affine-exponent criterion for Hanna's binomial-power integrality conjectures](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hanna-a181080-integrality?version=3) — 2026-12-01
 - [Resolving Bohac's plus-count sufficiency question for exact-weight QRAM discrimination](https://mathesis-omega-research.apps.chrono-ai.fun/papers/bohac-2025-qram-count-statistic-insufficiency?version=3) — 2026-11-30
 - [Zeros and ones of A309019 − A002487: proof of Beck's conjectures](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hardin-barker-a209723-edge-differences?version=6) — 2026-11-30
-- [Beri and Zelinsky's questions on the Norton and Kalita–Saikia thresholds](https://mathesis-omega-research.apps.chrono-ai.fun/papers/norton-threshold-differences?version=2) — 2026-11-30
 
 [Full catalog](https://github.com/the-omega-institute/mathesis-catalog) · [Formalization repository](https://github.com/the-omega-institute/mathesis-formalization) · [Mathesis site](https://mathesis-omega-research.apps.chrono-ai.fun) · [Formalization directory](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations)
