@@ -12,20 +12,20 @@ Public papers and formalization results of Mathesis, operated by Chrono AI.
 | [the-omega-institute/mathesis-formalization](https://github.com/the-omega-institute/mathesis-formalization) | Read the public results and evidence index; use the task's contribution action to submit a proof. |
 | [the-omega-institute/mathesis-catalog](https://github.com/the-omega-institute/mathesis-catalog) | Maintain catalog synchronization and publication. |
 
-Snapshot time: `2026-12-06T06:13:19.257159388Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
+Snapshot time: `2026-12-06T12:47:32.312797137Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
 
 | Metric | Count | Scope |
 |---|---:|---|
 | Public papers | 279 | in-scope collected works and exactly consented accepted author papers |
-| Registered statements | 1746 | in-scope nodes of selected versions, deduplicated by identity |
+| Registered statements | 1755 | in-scope nodes of selected versions, deduplicated by identity |
 | Independently verified statements | 0 | in-scope nodes with an exact target and matching public receipt |
 | Verified from existing library declarations | 0 | in-scope verified nodes whose receipt basis is library declarations |
 | Verified with new Lean | 0 | in-scope verified nodes whose receipt basis is new Lean |
 | Verified counterexamples / disproofs | 0 | in-scope public disproof receipts, counted separately |
 | Open formalization targets | 0 | in-scope confirmed targets without a verified proof |
-| Statements awaiting a formal target | 1746 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
+| Statements awaiting a formal target | 1755 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
 | Papers with Lean source | 274 | in-scope papers with an exact-commit paper-level source link |
-| Papers with a DOI | 279 | in-scope papers with a checked exact-version DOI in the public projection |
+| Papers with a DOI | 278 | in-scope papers with a checked exact-version DOI in the public projection |
 
 
 No in-scope work carries an MSC code; 279 in-scope papers are unclassified.
@@ -38,6 +38,7 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 
 ## Recent papers
 
+- [Bernáth's rounded recurrences: exponential rates for power norms](https://mathesis-omega-research.apps.chrono-ai.fun/papers/bernath-a400645-consecutive-ratio?version=7) — 2026-12-06
 - [An alternative proof of Cazenave's Laplacian–rank conjecture](https://mathesis-omega-research.apps.chrono-ai.fun/papers/cazenave-laplacian-rank?version=3) — 2026-12-05
 - [Shortest zero-XOR witnesses for Greathouse's bound: refining agchua's exact endpoints](https://mathesis-omega-research.apps.chrono-ai.fun/papers/greathouse-a359506?version=2) — 2026-12-05
 - [Five-robot reachability on seven- and ten-cycle cylinders: An alternative to Shallcross, Tuite and Vesel's proof of the conjecture of Klavžar et al.](https://mathesis-omega-research.apps.chrono-ai.fun/papers/klavzar-et-al-2025-mobile-general-position-cylinders?version=2) — 2026-12-05
@@ -47,6 +48,5 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 - [Deterministic Arms and Stability in the Viakhirev–Borodin–Mkrtchian Winner's Bias Bound](https://mathesis-omega-research.apps.chrono-ai.fun/papers/viakhirev-borodin-mkrtchian-deterministic-arm?version=2) — 2026-12-04
 - [Counterexamples to the slope-one digraph Laplacian spread conjecture of Barrett, Cameron, Evans, Hall and Kempton](https://mathesis-omega-research.apps.chrono-ai.fun/papers/op-bce20?version=2) — 2026-12-04
 - [A negative answer to Larotonda and Rey's norming-commutation question](https://mathesis-omega-research.apps.chrono-ai.fun/papers/larotonda-rey-problem-3-13?version=2) — 2026-12-03
-- [A negative answer to Jon Lee's Latin-square-type question for symmetric rank-threshold graphs](https://mathesis-omega-research.apps.chrono-ai.fun/papers/lee-2026-symmetric-rank-threshold-latin-square-type?version=2) — 2026-12-03
 
 [Full catalog](https://github.com/the-omega-institute/mathesis-catalog) · [Formalization repository](https://github.com/the-omega-institute/mathesis-formalization) · [Mathesis site](https://mathesis-omega-research.apps.chrono-ai.fun) · [Formalization directory](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations)
