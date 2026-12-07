@@ -12,7 +12,7 @@ Public papers and formalization results of Mathesis, operated by Chrono AI.
 | [the-omega-institute/mathesis-formalization](https://github.com/the-omega-institute/mathesis-formalization) | Read the public results and evidence index; use the task's contribution action to submit a proof. |
 | [the-omega-institute/mathesis-catalog](https://github.com/the-omega-institute/mathesis-catalog) | Maintain catalog synchronization and publication. |
 
-Snapshot time: `2026-12-06T23:15:49.532244265Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
+Snapshot time: `2026-12-07T01:57:01.124323074Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
 
 | Metric | Count | Scope |
 |---|---:|---|
@@ -25,7 +25,7 @@ Snapshot time: `2026-12-06T23:15:49.532244265Z` UTC. Counts cover current public
 | Open formalization targets | 0 | in-scope confirmed targets without a verified proof |
 | Statements awaiting a formal target | 1764 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
 | Papers with Lean source | 275 | in-scope papers with an exact-commit paper-level source link |
-| Papers with a DOI | 278 | in-scope papers with a checked exact-version DOI in the public projection |
+| Papers with a DOI | 280 | in-scope papers with a checked exact-version DOI in the public projection |
 
 
 No in-scope work carries an MSC code; 281 in-scope papers are unclassified.
