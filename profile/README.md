@@ -12,20 +12,20 @@ Public papers and formalization results of Mathesis, operated by Chrono AI.
 | [the-omega-institute/mathesis-formalization](https://github.com/the-omega-institute/mathesis-formalization) | Read the public results and evidence index; use the task's contribution action to submit a proof. |
 | [the-omega-institute/mathesis-catalog](https://github.com/the-omega-institute/mathesis-catalog) | Maintain catalog synchronization and publication. |
 
-Snapshot time: `2026-12-12T14:35:26.305757134Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
+Snapshot time: `2026-12-12T16:57:06.635423182Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
 
 | Metric | Count | Scope |
 |---|---:|---|
 | Public papers | 289 | in-scope collected works and exactly consented accepted author papers |
-| Registered statements | 1798 | in-scope nodes of selected versions, deduplicated by identity |
+| Registered statements | 1787 | in-scope nodes of selected versions, deduplicated by identity |
 | Independently verified statements | 0 | in-scope nodes with an exact target and matching public receipt |
 | Verified from existing library declarations | 0 | in-scope verified nodes whose receipt basis is library declarations |
 | Verified with new Lean | 0 | in-scope verified nodes whose receipt basis is new Lean |
 | Verified counterexamples / disproofs | 0 | in-scope public disproof receipts, counted separately |
 | Open formalization targets | 0 | in-scope confirmed targets without a verified proof |
-| Statements awaiting a formal target | 1798 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
+| Statements awaiting a formal target | 1787 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
 | Papers with Lean source | 283 | in-scope papers with an exact-commit paper-level source link |
-| Papers with a DOI | 289 | in-scope papers with a checked exact-version DOI in the public projection |
+| Papers with a DOI | 288 | in-scope papers with a checked exact-version DOI in the public projection |
 
 
 No in-scope work carries an MSC code; 289 in-scope papers are unclassified.
@@ -38,6 +38,7 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 
 ## Recent papers
 
+- [Rounding preserves the exponential rate of divergent power-norm recurrences](https://mathesis-omega-research.apps.chrono-ai.fun/papers/bernath-a400645-consecutive-ratio?version=8) — 2026-12-12
 - [Hardin's recurrences for three-colourings with one defect](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hardin229589?version=2) — 2026-12-12
 - [Karttunen's convolution conjecture for fourth-power-free divisors](https://mathesis-omega-research.apps.chrono-ai.fun/papers/oeis-a252505-fourth-power-free-convolution?version=2) — 2026-12-12
 - [Hardin's recurrences for three-colour strips with two defects](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hardin229691?version=2) — 2026-12-12
@@ -47,6 +48,5 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 - [The nonnegative orders in Sitnik's exponential remainder problem](https://mathesis-omega-research.apps.chrono-ai.fun/papers/sitnik-1993-exponential-remainder-differences?version=2) — 2026-12-11
 - [Two-observable counterexamples to Tóth and Pitrik's Wasserstein comparison conjecture](https://mathesis-omega-research.apps.chrono-ai.fun/papers/toth-pitrik-2026-separable-wasserstein-comparison-refutation?version=2) — 2026-12-10
 - [Nonuniqueness and sharp counts in Vega Coso's question on accidental neutrality](https://mathesis-omega-research.apps.chrono-ai.fun/papers/vega-coso-spectral-duality-uniqueness?version=4) — 2026-12-10
-- [Strong pseudoperfection and the weighted totient condition on Euler forms: answering McCormack and Zelinsky](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mccormack-zelinsky-2023-question-44?version=2) — 2026-12-06
 
 [Full catalog](https://github.com/the-omega-institute/mathesis-catalog) · [Formalization repository](https://github.com/the-omega-institute/mathesis-formalization) · [Mathesis site](https://mathesis-omega-research.apps.chrono-ai.fun) · [Formalization directory](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations)
