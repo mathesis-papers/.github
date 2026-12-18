@@ -12,23 +12,23 @@ Public papers and formalization results of Mathesis, operated by Chrono AI.
 | [the-omega-institute/mathesis-formalization](https://github.com/the-omega-institute/mathesis-formalization) | Read the public results and evidence index; use the task's contribution action to submit a proof. |
 | [the-omega-institute/mathesis-catalog](https://github.com/the-omega-institute/mathesis-catalog) | Maintain catalog synchronization and publication. |
 
-Snapshot time: `2026-12-17T11:50:42.95953646Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
+Snapshot time: `2026-12-18T19:51:25.36792432Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
 
 | Metric | Count | Scope |
 |---|---:|---|
-| Public papers | 300 | in-scope collected works and exactly consented accepted author papers |
-| Registered statements | 1831 | in-scope nodes of selected versions, deduplicated by identity |
+| Public papers | 311 | in-scope collected works and exactly consented accepted author papers |
+| Registered statements | 1880 | in-scope nodes of selected versions, deduplicated by identity |
 | Independently verified statements | 0 | in-scope nodes with an exact target and matching public receipt |
 | Verified from existing library declarations | 0 | in-scope verified nodes whose receipt basis is library declarations |
 | Verified with new Lean | 0 | in-scope verified nodes whose receipt basis is new Lean |
 | Verified counterexamples / disproofs | 0 | in-scope public disproof receipts, counted separately |
 | Open formalization targets | 0 | in-scope confirmed targets without a verified proof |
-| Statements awaiting a formal target | 1831 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
-| Papers with Lean source | 294 | in-scope papers with an exact-commit paper-level source link |
-| Papers with a DOI | 296 | in-scope papers with a checked exact-version DOI in the public projection |
+| Statements awaiting a formal target | 1880 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
+| Papers with Lean source | 305 | in-scope papers with an exact-commit paper-level source link |
+| Papers with a DOI | 310 | in-scope papers with a checked exact-version DOI in the public projection |
 
 
-No in-scope work carries an MSC code; 300 in-scope papers are unclassified.
+No in-scope work carries an MSC code; 311 in-scope papers are unclassified.
 
 ## Recent verified statements
 
@@ -38,15 +38,15 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 
 ## Recent papers
 
-- [Quantitative extensions of Vael's answer to Vasilyev's force-divergence question](https://mathesis-omega-research.apps.chrono-ai.fun/papers/vasilyev-2026-force-divergence-question-7-7?version=2) — 2026-12-17
-- [Simple axial algebras with total canonical orthogonality for Louis Halle Rowen's question](https://mathesis-omega-research.apps.chrono-ai.fun/papers/rowen-2026-total-axial-orthogonality?version=2) — 2026-12-17
-- [Hanna's four infinitude conjectures on first negative coefficients](https://mathesis-omega-research.apps.chrono-ai.fun/papers/h3958-negcoef?version=2) — 2026-12-17
-- [Lopes–Oliveira's transport question: an obstruction and a criterion for set-valued bounds](https://mathesis-omega-research.apps.chrono-ai.fun/papers/lopes-oliveira-2026-fixed-classical-target-wasserstein?version=2) — 2026-12-17
-- [A proof of Chang and Shrock's eigenvalue conjectures for toroidal Potts strips](https://mathesis-omega-research.apps.chrono-ai.fun/papers/changshrock2005square?version=2) — 2026-12-17
-- [Finite seeds in Rule 163 and conjectures of Hofmann, Barker, Yurramendi and Spezia](https://mathesis-omega-research.apps.chrono-ai.fun/papers/rule-163?version=2) — 2026-12-17
-- [A sharp negative answer to Martínez's largest-prime question for commuting π-elements](https://mathesis-omega-research.apps.chrono-ai.fun/papers/martinez-largest-prime-commuting?version=2) — 2026-12-16
-- [A negative answer to the Moore–Penrose inverse question of Aouichaoui, Buchała and Garcia](https://mathesis-omega-research.apps.chrono-ai.fun/papers/abg-common-inner-product?version=2) — 2026-12-16
-- [Proof of the even binomial moment conjecture of Brent, Ohtsuka, Osborn and Prodinger](https://mathesis-omega-research.apps.chrono-ai.fun/papers/brent-ohtsuka-osborn-prodinger-even-moment-integrality?version=2) — 2026-12-16
-- [Answers to Schiavo’s questions on repeated rent-or-buy](https://mathesis-omega-research.apps.chrono-ai.fun/papers/schiavo-2026-two-run-rent-or-buy?version=2) — 2026-12-16
+- [Powers of trace distance separate complete and conditional contraction](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hirche-george-nuradha-wilde-2026-faithful-conditional-gap?version=2) — 2026-12-17
+- [Unbounded triangle defects for the Tóth–Pitrik decomposition and separable distances](https://mathesis-omega-research.apps.chrono-ai.fun/papers/toth-pitrik-2026-separable-decomposition-triangle?version=2) — 2026-12-17
+- [Proof of the Chernevs’ hypothesis on cycles in structure graphs of finite extension fields](https://mathesis-omega-research.apps.chrono-ai.fun/papers/chernev-chernev-extension-field-cycles?version=2) — 2026-12-17
+- [Strongly log-concave counterexamples to Mansanarez, Poly and Swan's cumulant nonvanishing assertion](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mps-cumulant-coefficient-nonvanishing?version=2) — 2026-12-17
+- [Smyth completeness and iteration on unbounded spaces: Agyingi and Gaba's problem](https://mathesis-omega-research.apps.chrono-ai.fun/papers/agyingi-gaba-2026-problem-8-3?version=2) — 2026-12-17
+- [Recognition from one orientation: extending He's answer to Aval, Djenabou and McNamara](https://mathesis-omega-research.apps.chrono-ai.fun/papers/aval-djenabou-mcnamara-2023-orientation-multiset?version=2) — 2026-12-17
+- [Aguilar's twin-graph conjecture and the small orders](https://mathesis-omega-research.apps.chrono-ai.fun/papers/aguilar-2019-twin-graphs?version=2) — 2026-12-17
+- [Unbounded spread in perfect-code repair costs, answering Paleta's question](https://mathesis-omega-research.apps.chrono-ai.fun/papers/paleta-2026-problem-57-unbounded-repair-spread?version=2) — 2026-12-17
+- [Sharp layer bounds for the threshold conjecture of Fan, Kobayashi and Molnar](https://mathesis-omega-research.apps.chrono-ai.fun/papers/fan-kobayashi-molnar-2026-remark-4-16?version=2) — 2026-12-17
+- [Kurkov's row identity from Bacher and Reutenauer's recurrences and weighted Dyck paths](https://mathesis-omega-research.apps.chrono-ai.fun/papers/oeis-a102086-row-polynomial?version=2) — 2026-12-17
 
 [Full catalog](https://github.com/the-omega-institute/mathesis-catalog) · [Formalization repository](https://github.com/the-omega-institute/mathesis-formalization) · [Mathesis site](https://mathesis-omega-research.apps.chrono-ai.fun) · [Formalization directory](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations)
