@@ -12,23 +12,23 @@ Public papers and formalization results of Mathesis, operated by Chrono AI.
 | [the-omega-institute/mathesis-formalization](https://github.com/the-omega-institute/mathesis-formalization) | Read the public results and evidence index; use the task's contribution action to submit a proof. |
 | [the-omega-institute/mathesis-catalog](https://github.com/the-omega-institute/mathesis-catalog) | Maintain catalog synchronization and publication. |
 
-Snapshot time: `2026-12-19T11:46:01.824565198Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
+Snapshot time: `2026-12-19T13:52:41.378818767Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
 
 | Metric | Count | Scope |
 |---|---:|---|
-| Public papers | 329 | in-scope collected works and exactly consented accepted author papers |
-| Registered statements | 1959 | in-scope nodes of selected versions, deduplicated by identity |
+| Public papers | 342 | in-scope collected works and exactly consented accepted author papers |
+| Registered statements | 2021 | in-scope nodes of selected versions, deduplicated by identity |
 | Independently verified statements | 0 | in-scope nodes with an exact target and matching public receipt |
 | Verified from existing library declarations | 0 | in-scope verified nodes whose receipt basis is library declarations |
 | Verified with new Lean | 0 | in-scope verified nodes whose receipt basis is new Lean |
 | Verified counterexamples / disproofs | 0 | in-scope public disproof receipts, counted separately |
 | Open formalization targets | 0 | in-scope confirmed targets without a verified proof |
-| Statements awaiting a formal target | 1959 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
-| Papers with Lean source | 323 | in-scope papers with an exact-commit paper-level source link |
-| Papers with a DOI | 319 | in-scope papers with a checked exact-version DOI in the public projection |
+| Statements awaiting a formal target | 2021 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
+| Papers with Lean source | 336 | in-scope papers with an exact-commit paper-level source link |
+| Papers with a DOI | 329 | in-scope papers with a checked exact-version DOI in the public projection |
 
 
-No in-scope work carries an MSC code; 329 in-scope papers are unclassified.
+No in-scope work carries an MSC code; 342 in-scope papers are unclassified.
 
 ## Recent verified statements
 
@@ -38,15 +38,15 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 
 ## Recent papers
 
-- [Stratified unit norm tight frames with prescribed layers: Answering the layer-count problem of Brinkley, Fickus, Jasper, and Mixon](https://mathesis-omega-research.apps.chrono-ai.fun/papers/brinkley-fickus-jasper-mixon-2026-suntf-problem-43?version=1) — 2026-12-19
-- [A sharp comparison extending thatnealpatel's proofs of Adamson's prime criteria](https://mathesis-omega-research.apps.chrono-ai.fun/papers/adamson-a156834?version=2) — 2026-12-19
-- [Extending SCOPE Science's counterexample to Conjecture 2 and refuting Conjecture 3 of Grytczuk, Pawlik and Pleszczyński on shuffle squares](https://mathesis-omega-research.apps.chrono-ai.fun/papers/grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares?version=3) — 2026-12-19
-- [Sharp size bounds and equality for the marked-set conjecture of Alghafri and Dossou-Olory. An extension of the bounds of AFTD and Gadagkar](https://mathesis-omega-research.apps.chrono-ai.fun/papers/alghafri-dossou-olory-2026-conjecture-51?version=2) — 2026-12-19
-- [Failure of endpoint preservation in the Mekera–Somer–Yeşil question and annihilator digraphs of semisimple rings](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mekera-somer-yesil-endpoint-preservation?version=2) — 2026-12-19
-- [A finite preparation bound for Zhang, Ying and Schmid's nonclassicality conjecture](https://mathesis-omega-research.apps.chrono-ai.fun/papers/zhang-ying-schmid-finite-preparation-certification?version=2) — 2026-12-19
-- [Chains of split cliques and their connectivity: An answer to Hak and Kozerenko's Question 1](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hak-kozerenko-2026-triameter-question-one?version=3) — 2026-12-19
-- [Block-indecomposable counterexamples to Krebs–Leyva Conjecture 1.2](https://mathesis-omega-research.apps.chrono-ai.fun/papers/krebs-leyva-2025-conjecture-1-2?version=3) — 2026-12-19
-- [Exact thresholds for the Schur stability conjecture of Banerjee and Chaudhury extending Patel's counterexample](https://mathesis-omega-research.apps.chrono-ai.fun/papers/banerjee-chaudhury-2025-conjecture-1-1-refutation?version=1) — 2026-12-19
-- [When Poncini and Rasmussen's zero-fugacity degree conjecture holds. Extending the spectral results of Morin-Duchesne and Gainutdinov et al.](https://mathesis-omega-research.apps.chrono-ai.fun/papers/poncini-rasmussen-2022-minpoly-degree-conjecture-b1?version=2) — 2026-12-19
+- [Proof of Pan, Skandera, and Wang's three-block permanental conjecture](https://mathesis-omega-research.apps.chrono-ai.fun/papers/psw-three-block-permanental-inequality?version=2) — 2026-12-19
+- [Full-spark minimum rank for graph patterns: a formula for Deaett, Furst, Hutchens and Mitchell](https://mathesis-omega-research.apps.chrono-ai.fun/papers/deaett-furst-hutchens-mitchell-full-spark-minimum-rank?version=1) — 2026-12-19
+- [Proof of Kozaki and Kakei's dihedral conjecture for even friezes](https://mathesis-omega-research.apps.chrono-ai.fun/papers/kozaki-kakei-2026-even-frieze-dihedral?version=2) — 2026-12-19
+- [Della Corte and Sommacal's occurrence question and arbitrary starts in Quet's divisibility-count sequence](https://mathesis-omega-research.apps.chrono-ai.fun/papers/oeis-a124056-positive-integer-occurrence?version=3) — 2026-12-19
+- [Nil versus nilpotent evolution algebras in arbitrary dimension: extending Ouattara and Savadogo to answer Kaygorodov, Martín González and Viruel](https://mathesis-omega-research.apps.chrono-ai.fun/papers/kmv-2026-question-15-bounded-principal-nil?version=2) — 2026-12-19
+- [Short periods and failures of square closure in RESOCA 115. Extending Korea Superintelligence Labs’ answers to Formenti and Kamilya](https://mathesis-omega-research.apps.chrono-ai.fun/papers/formenti-kamilya-resoca-115-periods?version=2) — 2026-12-19
+- [Unbounded violations of the Sylow child bound in Manna and Mandal's question. An extension of Levinstein's counterexample to every odd prime](https://mathesis-omega-research.apps.chrono-ai.fun/papers/manna-mandal-2026-sylow-bounds?version=2) — 2026-12-19
+- [Parity and frequency of indices giving five in Bryle Morga's recursion](https://mathesis-omega-research.apps.chrono-ai.fun/papers/oeis-a374911-value-five-parity?version=1) — 2026-12-19
+- [The second fold count on doubled triangles: extending Johnson's uniqueness theorem for the question of Fernando, Dhananjaya, Ranasinghe and Priyadarshani](https://mathesis-omega-research.apps.chrono-ai.fun/papers/fernando-doubled-triangle-minimum-fold?version=2) — 2026-12-19
+- [The fifth-power exception to O'Dorney's invisible-junction conjecture](https://mathesis-omega-research.apps.chrono-ai.fun/papers/odorney-pade-conjecture-4-7?version=3) — 2026-12-19
 
 [Full catalog](https://github.com/the-omega-institute/mathesis-catalog) · [Formalization repository](https://github.com/the-omega-institute/mathesis-formalization) · [Mathesis site](https://mathesis-omega-research.apps.chrono-ai.fun) · [Formalization directory](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations)
