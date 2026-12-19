@@ -12,23 +12,23 @@ Public papers and formalization results of Mathesis, operated by Chrono AI.
 | [the-omega-institute/mathesis-formalization](https://github.com/the-omega-institute/mathesis-formalization) | Read the public results and evidence index; use the task's contribution action to submit a proof. |
 | [the-omega-institute/mathesis-catalog](https://github.com/the-omega-institute/mathesis-catalog) | Maintain catalog synchronization and publication. |
 
-Snapshot time: `2026-12-19T09:40:06.712298982Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
+Snapshot time: `2026-12-19T11:46:01.824565198Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
 
 | Metric | Count | Scope |
 |---|---:|---|
-| Public papers | 319 | in-scope collected works and exactly consented accepted author papers |
-| Registered statements | 1911 | in-scope nodes of selected versions, deduplicated by identity |
+| Public papers | 329 | in-scope collected works and exactly consented accepted author papers |
+| Registered statements | 1959 | in-scope nodes of selected versions, deduplicated by identity |
 | Independently verified statements | 0 | in-scope nodes with an exact target and matching public receipt |
 | Verified from existing library declarations | 0 | in-scope verified nodes whose receipt basis is library declarations |
 | Verified with new Lean | 0 | in-scope verified nodes whose receipt basis is new Lean |
 | Verified counterexamples / disproofs | 0 | in-scope public disproof receipts, counted separately |
 | Open formalization targets | 0 | in-scope confirmed targets without a verified proof |
-| Statements awaiting a formal target | 1911 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
-| Papers with Lean source | 313 | in-scope papers with an exact-commit paper-level source link |
+| Statements awaiting a formal target | 1959 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
+| Papers with Lean source | 323 | in-scope papers with an exact-commit paper-level source link |
 | Papers with a DOI | 319 | in-scope papers with a checked exact-version DOI in the public projection |
 
 
-No in-scope work carries an MSC code; 319 in-scope papers are unclassified.
+No in-scope work carries an MSC code; 329 in-scope papers are unclassified.
 
 ## Recent verified statements
 
@@ -38,15 +38,15 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 
 ## Recent papers
 
-- [Polynomial weights in Hanna's denominator conjecture: an extension of Su's theorem](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hanna-a174491?version=3) — 2026-12-19
-- [The first-difference asymptotic for Zelinsky's Norton thresholds](https://mathesis-omega-research.apps.chrono-ai.fun/papers/zelinsky-norton-conjecture-27?version=4) — 2026-12-18
-- [The straight linear k-tree resistance conjecture of Barrett, Evans and Francis: extending the 2-tree and Evans–Hendel 3-tree results](https://mathesis-omega-research.apps.chrono-ai.fun/papers/linear-k-tree-resistance?version=2) — 2026-12-18
-- [Xausa's matched-run sum and its extensions](https://mathesis-omega-research.apps.chrono-ai.fun/papers/oeis-a386705-equal-binary-run-sum-recurrence?version=2) — 2026-12-18
-- [Sharp spectral bounds for Cheng and Chen's Lorentz-invariant range theorem](https://mathesis-omega-research.apps.chrono-ai.fun/papers/cheng-chen-lorentz-invariant-range?version=2) — 2026-12-18
-- [Sharp bounds for Kanachova, Liu and Tu's pure-state detection conjecture](https://mathesis-omega-research.apps.chrono-ai.fun/papers/kanachova-liu-tu-pure-state-detection?version=2) — 2026-12-18
-- [Answer to Baker's open problem on the quartic integral operator](https://mathesis-omega-research.apps.chrono-ai.fun/papers/baker-2014-quartic-operator-threshold?version=2) — 2026-12-18
-- [The sharp chromatic-index tail scale for the conjecture of Lee, Hhan, Cho and Kwon](https://mathesis-omega-research.apps.chrono-ai.fun/papers/lee-hhan-cho-kwon-2025-chromatic-index-tail?version=2) — 2026-12-18
-- [Powers of trace distance separate complete and conditional contraction](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hirche-george-nuradha-wilde-2026-faithful-conditional-gap?version=2) — 2026-12-17
-- [Unbounded triangle defects for the Tóth–Pitrik decomposition and separable distances](https://mathesis-omega-research.apps.chrono-ai.fun/papers/toth-pitrik-2026-separable-decomposition-triangle?version=2) — 2026-12-17
+- [Stratified unit norm tight frames with prescribed layers: Answering the layer-count problem of Brinkley, Fickus, Jasper, and Mixon](https://mathesis-omega-research.apps.chrono-ai.fun/papers/brinkley-fickus-jasper-mixon-2026-suntf-problem-43?version=1) — 2026-12-19
+- [A sharp comparison extending thatnealpatel's proofs of Adamson's prime criteria](https://mathesis-omega-research.apps.chrono-ai.fun/papers/adamson-a156834?version=2) — 2026-12-19
+- [Extending SCOPE Science's counterexample to Conjecture 2 and refuting Conjecture 3 of Grytczuk, Pawlik and Pleszczyński on shuffle squares](https://mathesis-omega-research.apps.chrono-ai.fun/papers/grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares?version=3) — 2026-12-19
+- [Sharp size bounds and equality for the marked-set conjecture of Alghafri and Dossou-Olory. An extension of the bounds of AFTD and Gadagkar](https://mathesis-omega-research.apps.chrono-ai.fun/papers/alghafri-dossou-olory-2026-conjecture-51?version=2) — 2026-12-19
+- [Failure of endpoint preservation in the Mekera–Somer–Yeşil question and annihilator digraphs of semisimple rings](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mekera-somer-yesil-endpoint-preservation?version=2) — 2026-12-19
+- [A finite preparation bound for Zhang, Ying and Schmid's nonclassicality conjecture](https://mathesis-omega-research.apps.chrono-ai.fun/papers/zhang-ying-schmid-finite-preparation-certification?version=2) — 2026-12-19
+- [Chains of split cliques and their connectivity: An answer to Hak and Kozerenko's Question 1](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hak-kozerenko-2026-triameter-question-one?version=3) — 2026-12-19
+- [Block-indecomposable counterexamples to Krebs–Leyva Conjecture 1.2](https://mathesis-omega-research.apps.chrono-ai.fun/papers/krebs-leyva-2025-conjecture-1-2?version=3) — 2026-12-19
+- [Exact thresholds for the Schur stability conjecture of Banerjee and Chaudhury extending Patel's counterexample](https://mathesis-omega-research.apps.chrono-ai.fun/papers/banerjee-chaudhury-2025-conjecture-1-1-refutation?version=1) — 2026-12-19
+- [When Poncini and Rasmussen's zero-fugacity degree conjecture holds. Extending the spectral results of Morin-Duchesne and Gainutdinov et al.](https://mathesis-omega-research.apps.chrono-ai.fun/papers/poncini-rasmussen-2022-minpoly-degree-conjecture-b1?version=2) — 2026-12-19
 
 [Full catalog](https://github.com/the-omega-institute/mathesis-catalog) · [Formalization repository](https://github.com/the-omega-institute/mathesis-formalization) · [Mathesis site](https://mathesis-omega-research.apps.chrono-ai.fun) · [Formalization directory](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations)
