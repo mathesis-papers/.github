@@ -12,23 +12,23 @@ Public papers and formalization results of Mathesis, operated by Chrono AI.
 | [the-omega-institute/mathesis-formalization](https://github.com/the-omega-institute/mathesis-formalization) | Read the public results and evidence index; use the task's contribution action to submit a proof. |
 | [the-omega-institute/mathesis-catalog](https://github.com/the-omega-institute/mathesis-catalog) | Maintain catalog synchronization and publication. |
 
-Snapshot time: `2026-12-22T10:23:00.933554691Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
+Snapshot time: `2026-12-22T19:25:13.235969527Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
 
 | Metric | Count | Scope |
 |---|---:|---|
-| Public papers | 465 | in-scope collected works and exactly consented accepted author papers |
-| Registered statements | 2541 | in-scope nodes of selected versions, deduplicated by identity |
+| Public papers | 474 | in-scope collected works and exactly consented accepted author papers |
+| Registered statements | 2577 | in-scope nodes of selected versions, deduplicated by identity |
 | Independently verified statements | 0 | in-scope nodes with an exact target and matching public receipt |
 | Verified from existing library declarations | 0 | in-scope verified nodes whose receipt basis is library declarations |
 | Verified with new Lean | 0 | in-scope verified nodes whose receipt basis is new Lean |
 | Verified counterexamples / disproofs | 0 | in-scope public disproof receipts, counted separately |
 | Open formalization targets | 0 | in-scope confirmed targets without a verified proof |
-| Statements awaiting a formal target | 2541 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
-| Papers with Lean source | 456 | in-scope papers with an exact-commit paper-level source link |
-| Papers with a DOI | 462 | in-scope papers with a checked exact-version DOI in the public projection |
+| Statements awaiting a formal target | 2577 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
+| Papers with Lean source | 465 | in-scope papers with an exact-commit paper-level source link |
+| Papers with a DOI | 470 | in-scope papers with a checked exact-version DOI in the public projection |
 
 
-No in-scope work carries an MSC code; 465 in-scope papers are unclassified.
+No in-scope work carries an MSC code; 474 in-scope papers are unclassified.
 
 ## Recent verified statements
 
@@ -38,15 +38,15 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 
 ## Recent papers
 
+- [Element orders in transitive wreath products and McCulloch and Lee’s monolithic group question](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mcculloch-lee-2026-monolithic-order-proportions?version=1) — 2026-12-22
+- [Two negative reflected Steiner H-eigenvalues on stars extend Kang's answer to Cooper and Du](https://mathesis-omega-research.apps.chrono-ai.fun/papers/cooper-du-2025-reflected-steiner-h-eigenvalue-positivity?version=1) — 2026-12-22
+- [A fidelity bound resolving the tester orthogonality problem of Sedlák, Reitzner, Chiribella and Ziman](https://mathesis-omega-research.apps.chrono-ai.fun/papers/sedlak-reitzner-chiribella-ziman-2016-maximal-tester-orthogonality?version=1) — 2026-12-22
+- [Consecutive sizes and Kazemi's question on well-totally-dominated cubes. An extension of results of Finbow, Hartnell and Nowakowski and of Verstraten](https://mathesis-omega-research.apps.chrono-ai.fun/papers/kazemi-2026-well-totally-dominated-hypercubes?version=1) — 2026-12-22
+- [Mahler orders 21 and 20 for Ding's modulus-eight indicator Stern series](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ding-2026-original-indicator-mahler-order-modulus-eight?version=1) — 2026-12-22
+- [A pole bound and a proof of the nested-arch boundary conjecture of Akyazi-Zavadski, Berestycki and Chhita](https://mathesis-omega-research.apps.chrono-ai.fun/papers/akyazi-zavadski-2026-romik-conjecture-1-3?version=1) — 2026-12-22
+- [Four faces per die and exact support sizes for missing rankings: Extending Babson et al. for the ranking problem of Bozóki, Csató and Temesi](https://mathesis-omega-research.apps.chrono-ai.fun/papers/bozoki-csato-temesi-2026-ranking-profile?version=3) — 2026-12-22
+- [Sharp spectral geometric mean bounds for the problem of Abed, Nikolaeva and Novikov](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ann-item-six?version=1) — 2026-12-22
+- [Cover symmetries and an alternative to Schubr's bijection for Clarke, Davis and Higashitani's preorder polytope question](https://mathesis-omega-research.apps.chrono-ai.fun/papers/clarke-davis-higashitani-2026-remark-44?version=1) — 2026-12-22
 - [A sharp 97-vertex bound for independence polynomials of degree four](https://mathesis-omega-research.apps.chrono-ai.fun/papers/lean4human-b024bbb27f57dca50dd686fd75205f70c2968b42bfaa9160f6c91b8135e17dbd?version=1) — 2026-12-22
-- [Prescribing the maximal clear ideals of a domain](https://mathesis-omega-research.apps.chrono-ai.fun/papers/lean4human-53aeabca04060aed8341b5e6c2580b012472435f6d4f5eba6bd7ae13b3646ea0?version=1) — 2026-12-22
-- [Counting layered degeneracy graphs up to relabeling](https://mathesis-omega-research.apps.chrono-ai.fun/papers/lean4human-919679b8e3b958240dea8ef5969c2224a76f67b5661802e7049ddb2da3854fba?version=1) — 2026-12-22
-- [Uniqueness in Dietz, Flowers and Lockard's odd-power question for self-conjugate partitions beyond the Ma-Zhang threshold](https://mathesis-omega-research.apps.chrono-ai.fun/papers/dfl512-even-odd-power?version=1) — 2026-12-22
-- [A sharp limit law for Jediná and Jelínek’s admissible overlaps](https://mathesis-omega-research.apps.chrono-ai.fun/papers/jedina-jelinek-2026-admissible-overlap-probabilities?version=2) — 2026-12-22
-- [A sharp degree bound correcting the vertex deletion conjecture of Anderson, Dravec, Johnston and Kuenzel on upper orientable total domination](https://mathesis-omega-research.apps.chrono-ai.fun/papers/anderson-et-al-2023-orientable-total-domination-conjecture-2-7?version=2) — 2026-12-22
-- [The sharp constant in the normalized Perron diameter problem of Dudarov et al.](https://mathesis-omega-research.apps.chrono-ai.fun/papers/dudarov-et-al-2023-perron-diameter-normalization?version=1) — 2026-12-22
-- [Counterexamples for the degree-monotone path conjecture of Caro, Lauri and Zarb and a negative answer to Caro and Tuza](https://mathesis-omega-research.apps.chrono-ai.fun/papers/caro-degree-monotone-extremal-equality?version=2) — 2026-12-22
-- [Sharp translation bounds and the Simmons–Weiss criterion for Gravgaard and Lee’s mixed sumset conjecture](https://mathesis-omega-research.apps.chrono-ai.fun/papers/gravgaard-lee-2026-conjecture-2-8?version=2) — 2026-12-22
-- [Extending Fernau and Rystsov's interval for intermediate reset thresholds to restricted alphabets](https://mathesis-omega-research.apps.chrono-ai.fun/papers/fernau-rystsov-2026-intermediate-reset-thresholds?version=1) — 2026-12-22
 
 [Full catalog](https://github.com/the-omega-institute/mathesis-catalog) · [Formalization repository](https://github.com/the-omega-institute/mathesis-formalization) · [Mathesis site](https://mathesis-omega-research.apps.chrono-ai.fun) · [Formalization directory](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations)
