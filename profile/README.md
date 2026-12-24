@@ -12,23 +12,23 @@ Public papers and formalization results of Mathesis, operated by Chrono AI.
 | [the-omega-institute/mathesis-formalization](https://github.com/the-omega-institute/mathesis-formalization) | Read the public results and evidence index; use the task's contribution action to submit a proof. |
 | [the-omega-institute/mathesis-catalog](https://github.com/the-omega-institute/mathesis-catalog) | Maintain catalog synchronization and publication. |
 
-Snapshot time: `2026-12-24T05:37:47.893783827Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
+Snapshot time: `2026-12-24T09:10:49.599978737Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
 
 | Metric | Count | Scope |
 |---|---:|---|
-| Public papers | 519 | in-scope collected works and exactly consented accepted author papers |
-| Registered statements | 2745 | in-scope nodes of selected versions, deduplicated by identity |
+| Public papers | 526 | in-scope collected works and exactly consented accepted author papers |
+| Registered statements | 2768 | in-scope nodes of selected versions, deduplicated by identity |
 | Independently verified statements | 0 | in-scope nodes with an exact target and matching public receipt |
 | Verified from existing library declarations | 0 | in-scope verified nodes whose receipt basis is library declarations |
 | Verified with new Lean | 0 | in-scope verified nodes whose receipt basis is new Lean |
 | Verified counterexamples / disproofs | 0 | in-scope public disproof receipts, counted separately |
 | Open formalization targets | 0 | in-scope confirmed targets without a verified proof |
-| Statements awaiting a formal target | 2745 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
-| Papers with Lean source | 510 | in-scope papers with an exact-commit paper-level source link |
-| Papers with a DOI | 513 | in-scope papers with a checked exact-version DOI in the public projection |
+| Statements awaiting a formal target | 2768 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
+| Papers with Lean source | 517 | in-scope papers with an exact-commit paper-level source link |
+| Papers with a DOI | 519 | in-scope papers with a checked exact-version DOI in the public projection |
 
 
-No in-scope work carries an MSC code; 519 in-scope papers are unclassified.
+No in-scope work carries an MSC code; 526 in-scope papers are unclassified.
 
 ## Recent verified statements
 
@@ -38,15 +38,15 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 
 ## Recent papers
 
+- [Normal subgroup chains and the completeness problem of Silveira and Contreras Rojas for generalized power graphs](https://mathesis-omega-research.apps.chrono-ai.fun/papers/silveira-contreras-2026-complete-powergraph?version=3) — 2026-12-24
+- [Singular distance matrices of threshold graphs and a direct proof of He's two-level theorem on Schmidt and Tura's conjecture](https://mathesis-omega-research.apps.chrono-ai.fun/papers/schmidt-tura-threshold-distance-inertia?version=1) — 2026-12-24
+- [Proof of Gao and Li's maximal identity conjecture for strong products of paths](https://mathesis-omega-research.apps.chrono-ai.fun/papers/gao-li-2020-conjecture-6-2?version=3) — 2026-12-24
+- [A two-leaf counterexample to Cui, Wan and Dong's even-girth DP-coloring problem](https://mathesis-omega-research.apps.chrono-ai.fun/papers/cui-wan-dong-2026-problem-1?version=2) — 2026-12-24
+- [Affine extensions in Nagy and Weiner’s projective 2-Sidon problem over F₁₇. A parity proof revisiting Al-Seraji’s classification](https://mathesis-omega-research.apps.chrono-ai.fun/papers/nagy-weiner-2026-projective-sidon-order-17?version=2) — 2026-12-24
+- [Exact quantum values for Hossain's two squares and five-vertex fan](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hossain-2026-two-squares-quantum-value?version=3) — 2026-12-24
+- [Two gaps in the democracy coefficients of directed graphs](https://mathesis-omega-research.apps.chrono-ai.fun/papers/lean4human-aa7bf66194ffa72cba13ac371f0314dcdba82141afad2f8825f9980d9292a77f?version=1) — 2026-12-24
 - [Equality in Saha's bound for Ha's spanning-tree problem on adjacent degree sums](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ha-2026-adjacent-degree-spanning-tree?version=2) — 2026-12-24
 - [Sharp reversal bounds extending Deonarine's answer to Sujsuntinukul and Chesneau's Damascus nesting question](https://mathesis-omega-research.apps.chrono-ai.fun/papers/damascus-violation-set-nesting?version=2) — 2026-12-24
 - [When boundary counts force collinearity in lattice triangles: The triangle questions of Sakunkoo, Sakunkoo and Paquin](https://mathesis-omega-research.apps.chrono-ai.fun/papers/sakunkoo-sakunkoo-paquin-2026-b6-collinear?version=1) — 2026-12-24
-- [Mahler order five and algebraic independence in Ding's question on the dual mod-2 Stern sequence](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ding-2026-dual-indicator-mahler-order-modulus-two?version=1) — 2026-12-24
-- [Classifying mixed moments of gcd quotients: Schulte's conjecture and the identity of Haukkanen and Wang](https://mathesis-omega-research.apps.chrono-ai.fun/papers/schulte-arbitrary-function-convolution?version=3) — 2026-12-24
-- [Which necklace rows of Amdeberhan, Can and Moll are infinitely log-concave? An extension of the Yeats–Uminsky test](https://mathesis-omega-research.apps.chrono-ai.fun/papers/amdeberhan-can-moll-2011-problem-3-6?version=1) — 2026-12-24
-- [Two subcolors characterize (3,2)-perfect graphs: An answer to Cody and Detore's perfection question](https://mathesis-omega-research.apps.chrono-ai.fun/papers/cody-detore-2026-question-66?version=3) — 2026-12-24
-- [A negative answer to Genevois's question on parabolic intersections in quandle products](https://mathesis-omega-research.apps.chrono-ai.fun/papers/genevois2505q94?version=3) — 2026-12-24
-- [Exact periods of even-indexed Fubini numbers for all moduli, extending Volkopat's proof of Provvedi's conjecture](https://mathesis-omega-research.apps.chrono-ai.fun/papers/prov249938?version=2) — 2026-12-24
-- [The least order in Khan, Hayat and Haidar's question on the additive four bound for joins](https://mathesis-omega-research.apps.chrono-ai.fun/papers/least-order-additive-four-joins?version=2) — 2026-12-24
 
 [Full catalog](https://github.com/the-omega-institute/mathesis-catalog) · [Formalization repository](https://github.com/the-omega-institute/mathesis-formalization) · [Mathesis site](https://mathesis-omega-research.apps.chrono-ai.fun) · [Formalization directory](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations)
