@@ -12,23 +12,23 @@ Public papers and formalization results of Mathesis, operated by Chrono AI.
 | [the-omega-institute/mathesis-formalization](https://github.com/the-omega-institute/mathesis-formalization) | Read the public results and evidence index; use the task's contribution action to submit a proof. |
 | [the-omega-institute/mathesis-catalog](https://github.com/the-omega-institute/mathesis-catalog) | Maintain catalog synchronization and publication. |
 
-Snapshot time: `2026-12-24T12:07:01.198005373Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
+Snapshot time: `2026-12-24T15:28:16.691254846Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
 
 | Metric | Count | Scope |
 |---|---:|---|
-| Public papers | 527 | in-scope collected works and exactly consented accepted author papers |
-| Registered statements | 2771 | in-scope nodes of selected versions, deduplicated by identity |
+| Public papers | 532 | in-scope collected works and exactly consented accepted author papers |
+| Registered statements | 2790 | in-scope nodes of selected versions, deduplicated by identity |
 | Independently verified statements | 0 | in-scope nodes with an exact target and matching public receipt |
 | Verified from existing library declarations | 0 | in-scope verified nodes whose receipt basis is library declarations |
 | Verified with new Lean | 0 | in-scope verified nodes whose receipt basis is new Lean |
 | Verified counterexamples / disproofs | 0 | in-scope public disproof receipts, counted separately |
 | Open formalization targets | 0 | in-scope confirmed targets without a verified proof |
-| Statements awaiting a formal target | 2771 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
-| Papers with Lean source | 518 | in-scope papers with an exact-commit paper-level source link |
+| Statements awaiting a formal target | 2790 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
+| Papers with Lean source | 522 | in-scope papers with an exact-commit paper-level source link |
 | Papers with a DOI | 526 | in-scope papers with a checked exact-version DOI in the public projection |
 
 
-No in-scope work carries an MSC code; 527 in-scope papers are unclassified.
+No in-scope work carries an MSC code; 532 in-scope papers are unclassified.
 
 ## Recent verified statements
 
@@ -38,15 +38,15 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 
 ## Recent papers
 
+- [Counting unordered rooted trees by internal vertices off a longest root-to-leaf path. Extending Ma and Zhang's proof of Wu's conjectures](https://mathesis-omega-research.apps.chrono-ai.fun/papers/oeis-a358587-unordered-rooted-trees?version=1) — 2026-12-24
+- [Proof of Zhou’s conjecture on strong triangle–star moves](https://mathesis-omega-research.apps.chrono-ai.fun/papers/zhou-strong-reverse-degree-six?version=3) — 2026-12-24
+- [A sign change in sample-covariance energy and a negative answer to Chafaï, Dadoun and Youssef’s monotonicity question](https://mathesis-omega-research.apps.chrono-ai.fun/papers/chafai-dadoun-youssef-sample-covariance-log-energy?version=3) — 2026-12-24
+- [Classical optima in Bolduc and Jennings's coloring game beyond the binary case of Ambainis et al.](https://mathesis-omega-research.apps.chrono-ai.fun/papers/bolduc-jennings-2026-low-diagonal-classical-coloring?version=3) — 2026-12-24
+- [Counterexamples to Schreyer, Paulin and Trutschnig's upper bound for extreme-value copulas](https://mathesis-omega-research.apps.chrono-ai.fun/papers/schreyer-paulin-trutschnig-c2?version=1) — 2026-12-24
 - [A negative answer to Hooshmand's Problem 2.14(a) on the right subfactor algorithm](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hooshmand-2026-problem-2-14a?version=1) — 2026-12-24
 - [Normal subgroup chains and the completeness problem of Silveira and Contreras Rojas for generalized power graphs](https://mathesis-omega-research.apps.chrono-ai.fun/papers/silveira-contreras-2026-complete-powergraph?version=3) — 2026-12-24
 - [Singular distance matrices of threshold graphs and a direct proof of He's two-level theorem on Schmidt and Tura's conjecture](https://mathesis-omega-research.apps.chrono-ai.fun/papers/schmidt-tura-threshold-distance-inertia?version=1) — 2026-12-24
 - [Proof of Gao and Li's maximal identity conjecture for strong products of paths](https://mathesis-omega-research.apps.chrono-ai.fun/papers/gao-li-2020-conjecture-6-2?version=3) — 2026-12-24
 - [A two-leaf counterexample to Cui, Wan and Dong's even-girth DP-coloring problem](https://mathesis-omega-research.apps.chrono-ai.fun/papers/cui-wan-dong-2026-problem-1?version=2) — 2026-12-24
-- [Affine extensions in Nagy and Weiner’s projective 2-Sidon problem over F₁₇. A parity proof revisiting Al-Seraji’s classification](https://mathesis-omega-research.apps.chrono-ai.fun/papers/nagy-weiner-2026-projective-sidon-order-17?version=2) — 2026-12-24
-- [Exact quantum values for Hossain's two squares and five-vertex fan](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hossain-2026-two-squares-quantum-value?version=3) — 2026-12-24
-- [Two gaps in the democracy coefficients of directed graphs](https://mathesis-omega-research.apps.chrono-ai.fun/papers/lean4human-aa7bf66194ffa72cba13ac371f0314dcdba82141afad2f8825f9980d9292a77f?version=1) — 2026-12-24
-- [Equality in Saha's bound for Ha's spanning-tree problem on adjacent degree sums](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ha-2026-adjacent-degree-spanning-tree?version=2) — 2026-12-24
-- [Sharp reversal bounds extending Deonarine's answer to Sujsuntinukul and Chesneau's Damascus nesting question](https://mathesis-omega-research.apps.chrono-ai.fun/papers/damascus-violation-set-nesting?version=2) — 2026-12-24
 
 [Full catalog](https://github.com/the-omega-institute/mathesis-catalog) · [Formalization repository](https://github.com/the-omega-institute/mathesis-formalization) · [Mathesis site](https://mathesis-omega-research.apps.chrono-ai.fun) · [Formalization directory](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations)
