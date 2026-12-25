@@ -12,23 +12,23 @@ Public papers and formalization results of Mathesis, operated by Chrono AI.
 | [the-omega-institute/mathesis-formalization](https://github.com/the-omega-institute/mathesis-formalization) | Read the public results and evidence index; use the task's contribution action to submit a proof. |
 | [the-omega-institute/mathesis-catalog](https://github.com/the-omega-institute/mathesis-catalog) | Maintain catalog synchronization and publication. |
 
-Snapshot time: `2026-12-25T00:52:50.74636151Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
+Snapshot time: `2026-12-25T04:23:23.126752438Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
 
 | Metric | Count | Scope |
 |---|---:|---|
-| Public papers | 558 | in-scope collected works and exactly consented accepted author papers |
-| Registered statements | 2875 | in-scope nodes of selected versions, deduplicated by identity |
+| Public papers | 567 | in-scope collected works and exactly consented accepted author papers |
+| Registered statements | 2903 | in-scope nodes of selected versions, deduplicated by identity |
 | Independently verified statements | 0 | in-scope nodes with an exact target and matching public receipt |
 | Verified from existing library declarations | 0 | in-scope verified nodes whose receipt basis is library declarations |
 | Verified with new Lean | 0 | in-scope verified nodes whose receipt basis is new Lean |
 | Verified counterexamples / disproofs | 0 | in-scope public disproof receipts, counted separately |
 | Open formalization targets | 0 | in-scope confirmed targets without a verified proof |
-| Statements awaiting a formal target | 2875 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
-| Papers with Lean source | 548 | in-scope papers with an exact-commit paper-level source link |
-| Papers with a DOI | 541 | in-scope papers with a checked exact-version DOI in the public projection |
+| Statements awaiting a formal target | 2903 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
+| Papers with Lean source | 557 | in-scope papers with an exact-commit paper-level source link |
+| Papers with a DOI | 555 | in-scope papers with a checked exact-version DOI in the public projection |
 
 
-No in-scope work carries an MSC code; 558 in-scope papers are unclassified.
+No in-scope work carries an MSC code; 567 in-scope papers are unclassified.
 
 ## Recent verified statements
 
@@ -38,15 +38,15 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 
 ## Recent papers
 
+- [Extremal sets in Cicerone's fault-tolerant mutual-visibility problem for K(k+4,2)](https://mathesis-omega-research.apps.chrono-ai.fun/papers/cicerone-2026-kneser-plus-four-mutual?version=1) — 2026-12-25
+- [Sharp seed bounds for He’s counterexample to the ceiling conjecture of Isgur, Kuznetsov and Tanny](https://mathesis-omega-research.apps.chrono-ai.fun/papers/isgur-kuznetsov-tanny-2012-conjecture-3-3?version=1) — 2026-12-25
+- [A uniform gap in Mane's strict amplitude conjecture for negative-index Fibonacci polynomials](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mane-2026-negative-index-fibonacci-strict-amplitude?version=2) — 2026-12-25
+- [Three forced monochromatic triangles in the nine-row problem of Brouwer, Joe, Noble and Noble. Extending Four colors are necessary on the nine-row triangular lattice](https://mathesis-omega-research.apps.chrono-ai.fun/papers/brouwer-joe-noble-noble-2024-triangular-lattice-question-2?version=1) — 2026-12-25
+- [Counterexamples to Gurvich, Krnc, Milanič and Vyalyi's leaf-root edge-deletion conjecture](https://mathesis-omega-research.apps.chrono-ai.fun/papers/gurvich-krnc-milanic-vyalyi-2026-leaf-root-edge-deletion?version=2) — 2026-12-25
+- [A negative answer to Suil O's question on three distance eigenvalues](https://mathesis-omega-research.apps.chrono-ai.fun/papers/suil-o-2026-nonregular-distance-spectrum?version=2) — 2026-12-25
+- [Unbounded greedy error for wild numbers in highly connected bipartite graphs via the wheel of Anders, Foster-Greenwood, Garcia and Krawzik](https://mathesis-omega-research.apps.chrono-ai.fun/papers/anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap?version=1) — 2026-12-25
+- [Exact multiplicities in Ayyer and Singla's stationary denominator problem](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ayyer-singla-2019-stationary-denominator-factorization?version=2) — 2026-12-25
+- [A pairing formula for glove numbers and the clean handshake conjecture of Byrne, Sherwood and Wilmarth for complete graphs](https://mathesis-omega-research.apps.chrono-ai.fun/papers/byrne-sherwood-wilmarth-clean-handshake-conjecture-2?version=3) — 2026-12-25
 - [Solving Kamat and Kola's AVD-total coloring problem for direct products of odd complete graphs](https://mathesis-omega-research.apps.chrono-ai.fun/papers/avd-total-coloring-odd-complete-products?version=1) — 2026-12-25
-- [A sharp covariance bound for the Gaussian DDVV quotient – An answer to the question of Ge, Li, Tang and Zhou](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ge-li-tang-zhou-ddvv-gaussian-quotient?version=1) — 2026-12-25
-- [Sharp bounds for the second dispersion coefficient and a proof of Lóczi and Ketcheson's conjecture](https://mathesis-omega-research.apps.chrono-ai.fun/papers/loczi-ketcheson-2026-periodic-dispersion-coefficient?version=3) — 2026-12-25
-- [All ties in Dossou-Olory’s unicyclic Problem 4.1 as listed by Alghafri and Dossou-Olory. Extending the results of Zixuan He and Bhattacharjee et al. on connected induced subgraphs](https://mathesis-omega-research.apps.chrono-ai.fun/papers/alghafri-dossou-olory-2026-unicyclic-cut-minima?version=1) — 2026-12-25
-- [Mixed differences extend the theorem of Marosi and GPT on the Ehrhart suffix-swap conjecture of Lee, Vindas-Meléndez and Wang](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ehrhart-suffix-swap?version=1) — 2026-12-25
-- [Three internal arcs per node in unshifted ornaments (a partial answer to Aceska, Lort, Ripperger and Wilcher)](https://mathesis-omega-research.apps.chrono-ai.fun/papers/aceska-lort-ripperger-wilcher-scaled-site-counts?version=3) — 2026-12-25
-- [Van Diest’s graph is the unique smallest witness to the D₃ versus D₄ conjecture of Łuczak, Polcyn and Reiher](https://mathesis-omega-research.apps.chrono-ai.fun/papers/luczak-polcyn-reiher-conjecture-5-3?version=2) — 2026-12-24
-- [Permutation orders extending He's shelling of Sagan and Sundaram's ordered partitions with block sizes one modulo d](https://mathesis-omega-research.apps.chrono-ai.fun/papers/sagan-sundaram-remainder-one-shellability?version=3) — 2026-12-24
-- [A normalizer form of the Fischer–Clifford count for Khaefi and Seiedali’s subgroup problem for involutions](https://mathesis-omega-research.apps.chrono-ai.fun/papers/khaefi-seiedali-twisted-image-subgroup-criterion?version=1) — 2026-12-24
-- [Optimal starting points for the skew-line locus in Smarandache's two-sphere problem](https://mathesis-omega-research.apps.chrono-ai.fun/papers/smarandache-skew-sphere-locus?version=1) — 2026-12-24
 
 [Full catalog](https://github.com/the-omega-institute/mathesis-catalog) · [Formalization repository](https://github.com/the-omega-institute/mathesis-formalization) · [Mathesis site](https://mathesis-omega-research.apps.chrono-ai.fun) · [Formalization directory](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations)
