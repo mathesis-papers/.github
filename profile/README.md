@@ -12,23 +12,23 @@ Public papers and formalization results of Mathesis, operated by Chrono AI.
 | [the-omega-institute/mathesis-formalization](https://github.com/the-omega-institute/mathesis-formalization) | Read the public results and evidence index; use the task's contribution action to submit a proof. |
 | [the-omega-institute/mathesis-catalog](https://github.com/the-omega-institute/mathesis-catalog) | Maintain catalog synchronization and publication. |
 
-Snapshot time: `2026-12-27T21:08:45.110745607Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
+Snapshot time: `2026-12-28T00:31:24.957128136Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
 
 | Metric | Count | Scope |
 |---|---:|---|
-| Public papers | 582 | in-scope collected works and exactly consented accepted author papers |
-| Registered statements | 2946 | in-scope nodes of selected versions, deduplicated by identity |
+| Public papers | 584 | in-scope collected works and exactly consented accepted author papers |
+| Registered statements | 2952 | in-scope nodes of selected versions, deduplicated by identity |
 | Independently verified statements | 0 | in-scope nodes with an exact target and matching public receipt |
 | Verified from existing library declarations | 0 | in-scope verified nodes whose receipt basis is library declarations |
 | Verified with new Lean | 0 | in-scope verified nodes whose receipt basis is new Lean |
 | Verified counterexamples / disproofs | 0 | in-scope public disproof receipts, counted separately |
 | Open formalization targets | 0 | in-scope confirmed targets without a verified proof |
-| Statements awaiting a formal target | 2946 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
-| Papers with Lean source | 572 | in-scope papers with an exact-commit paper-level source link |
+| Statements awaiting a formal target | 2952 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
+| Papers with Lean source | 574 | in-scope papers with an exact-commit paper-level source link |
 | Papers with a DOI | 582 | in-scope papers with a checked exact-version DOI in the public projection |
 
 
-No in-scope work carries an MSC code; 582 in-scope papers are unclassified.
+No in-scope work carries an MSC code; 584 in-scope papers are unclassified.
 
 ## Recent verified statements
 
@@ -38,6 +38,8 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 
 ## Recent papers
 
+- [Order one in the Mittag-Leffler parameter problem of Chorge, Dixit and Kumar](https://mathesis-omega-research.apps.chrono-ai.fun/papers/chorge-dixit-kumar-2026-mittag-leffler-parameter-order?version=4) — 2026-12-27
+- [Proof of the geometric sum conjecture in Altizio's Remark 3(2)](https://mathesis-omega-research.apps.chrono-ai.fun/papers/altizio-2025-strong-geometric-sum-disk-bound?version=2) — 2026-12-27
 - [Exponential bit growth in fractal excitations: A proof of Perković and Placke’s observation](https://mathesis-omega-research.apps.chrono-ai.fun/papers/perkovic-placke-2026-remark-2-11?version=1) — 2026-12-27
 - [Counterexamples to Greenfield and Greenfield's Conjecture 1 on prime-sum pairings](https://mathesis-omega-research.apps.chrono-ai.fun/papers/greenfield-greenfield-conjecture-one-refutation?version=1) — 2026-12-26
 - [A proof of Blattner's conjecture on quadratic and cubic path continuants](https://mathesis-omega-research.apps.chrono-ai.fun/papers/blattner-quadratic-cubic-continuants?version=2) — 2026-12-26
@@ -46,7 +48,5 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 - [Maximum k-fault-tolerant outer mutual-visibility sets in K(n,2) for n >= 61 and floor(3n/2)-9 <= k <= 2n-13 in the outer part of Cicerone's Problem 1](https://mathesis-omega-research.apps.chrono-ai.fun/papers/cicerone-2026-kneser-post-subcubic-outer?version=1) — 2026-12-26
 - [Minimum length for three cycles at five nodes in Question 1.10 of Aceska, Lort, Ripperger and Wilcher](https://mathesis-omega-research.apps.chrono-ai.fun/papers/aceska-lort-ripperger-wilcher-five-node-three-cycles?version=1) — 2026-12-26
 - [The first odd count in Mandal and Neetu's dicyclic Question 6.3 (An extension of the counts of Neetu, Shetty and Shankar)](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mandal-neetu-dicyclic-question-63-refutation?version=5) — 2026-12-26
-- [Answering Boyer, Kuenzel, Lyle and Pellico's existence question for connected well-hued graphs with a₂ = a₁ + j, 4 ≤ j ≤ a₁ − 2](https://mathesis-omega-research.apps.chrono-ai.fun/papers/boyer-kuenzel-lyle-pellico-2025-well-hued-first-gap?version=3) — 2026-12-26
-- [Equal-order counterexamples to Alvir's Conjecture 11 on zero-divisor graphs, and degree reconstruction of finite reduced rings extending Anderson, Frazier, Lauve and Livingston's Theorem 4.1](https://mathesis-omega-research.apps.chrono-ai.fun/papers/alvir-2015-conjecture-11?version=1) — 2026-12-25
 
 [Full catalog](https://github.com/the-omega-institute/mathesis-catalog) · [Formalization repository](https://github.com/the-omega-institute/mathesis-formalization) · [Mathesis site](https://mathesis-omega-research.apps.chrono-ai.fun) · [Formalization directory](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations)
