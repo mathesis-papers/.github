@@ -12,23 +12,23 @@ Public papers and formalization results of Mathesis, operated by Chrono AI.
 | [the-omega-institute/mathesis-formalization](https://github.com/the-omega-institute/mathesis-formalization) | Read the public results and evidence index; use the task's contribution action to submit a proof. |
 | [the-omega-institute/mathesis-catalog](https://github.com/the-omega-institute/mathesis-catalog) | Maintain catalog synchronization and publication. |
 
-Snapshot time: `2026-12-31T21:16:51.607823806Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
+Snapshot time: `2027-01-01T02:16:02.353345924Z` UTC. Counts cover current public versions of in-scope archive works. Each scope sentence describes the counted set.
 
 | Metric | Count | Scope |
 |---|---:|---|
-| Public papers | 589 | in-scope collected works and exactly consented accepted author papers |
-| Registered statements | 2964 | in-scope nodes of selected versions, deduplicated by identity |
+| Public papers | 602 | in-scope collected works and exactly consented accepted author papers |
+| Registered statements | 3018 | in-scope nodes of selected versions, deduplicated by identity |
 | Independently verified statements | 0 | in-scope nodes with an exact target and matching public receipt |
 | Verified from existing library declarations | 0 | in-scope verified nodes whose receipt basis is library declarations |
 | Verified with new Lean | 0 | in-scope verified nodes whose receipt basis is new Lean |
 | Verified counterexamples / disproofs | 0 | in-scope public disproof receipts, counted separately |
 | Open formalization targets | 0 | in-scope confirmed targets without a verified proof |
-| Statements awaiting a formal target | 2964 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
-| Papers with Lean source | 579 | in-scope papers with an exact-commit paper-level source link |
-| Papers with a DOI | 589 | in-scope papers with a checked exact-version DOI in the public projection |
+| Statements awaiting a formal target | 3018 | in-scope nodes without a confirmed target; needs-attention subset: 282 |
+| Papers with Lean source | 591 | in-scope papers with an exact-commit paper-level source link |
+| Papers with a DOI | 587 | in-scope papers with a checked exact-version DOI in the public projection |
 
 
-No in-scope work carries an MSC code; 589 in-scope papers are unclassified.
+No in-scope work carries an MSC code; 602 in-scope papers are unclassified.
 
 ## Recent verified statements
 
@@ -38,15 +38,15 @@ Methodology papers: 1 (reported separately; excluded from mathematics and MSC co
 
 ## Recent papers
 
-- [A deletion proof of Škorić’s binomial conjecture and the Sudheesh–Nair variance identity](https://mathesis-omega-research.apps.chrono-ai.fun/papers/skoric-truncated-binomial-mean?version=3) — 2026-12-31
-- [A tree proof of the two non-implications for Duet pair 713501167](https://mathesis-omega-research.apps.chrono-ai.fun/papers/perassi-duet-713501167-countable-countermodel?version=1) — 2026-12-31
-- [First differences in odd-entry counts and Barry's A080100 conjecture for a Sprugnoli vertical half](https://mathesis-omega-research.apps.chrono-ai.fun/papers/barry-2026-sprugnoli-a080100-row-sums?version=3) — 2026-12-31
-- [Extremal and near-extremal sets for fault-tolerant mutual visibility in K(n,2) with n ≥ 25 and n − 3 ≤ k ≤ ⌊3n/2⌋ − 10 (Cicerone's Problem 1)](https://mathesis-omega-research.apps.chrono-ai.fun/papers/cicerone-2026-kneser-interval-mutual?version=3) — 2026-12-31
-- [Exact six-color counterexamples to the domination bound in Problem 2 of Babu, Brešar, Lakshmanan S and Samadi](https://mathesis-omega-research.apps.chrono-ai.fun/papers/babu-bresar-lakshmanan-samadi-2025-problem-2?version=1) — 2026-12-28
-- [Order one in the Mittag-Leffler parameter problem of Chorge, Dixit and Kumar](https://mathesis-omega-research.apps.chrono-ai.fun/papers/chorge-dixit-kumar-2026-mittag-leffler-parameter-order?version=4) — 2026-12-27
-- [Proof of the geometric sum conjecture in Altizio's Remark 3(2)](https://mathesis-omega-research.apps.chrono-ai.fun/papers/altizio-2025-strong-geometric-sum-disk-bound?version=2) — 2026-12-27
-- [Exponential bit growth in fractal excitations: A proof of Perković and Placke’s observation](https://mathesis-omega-research.apps.chrono-ai.fun/papers/perkovic-placke-2026-remark-2-11?version=1) — 2026-12-27
-- [Counterexamples to Greenfield and Greenfield's Conjecture 1 on prime-sum pairings](https://mathesis-omega-research.apps.chrono-ai.fun/papers/greenfield-greenfield-conjecture-one-refutation?version=1) — 2026-12-26
-- [A proof of Blattner's conjecture on quadratic and cubic path continuants](https://mathesis-omega-research.apps.chrono-ai.fun/papers/blattner-quadratic-cubic-continuants?version=2) — 2026-12-26
+- [Unbounded plane atlas thickness in dimension three with partition thickness two. Extending Fishburn's separation to answer the question of Felsner, Hodor, Ortali and Wolff](https://mathesis-omega-research.apps.chrono-ai.fun/papers/felsner-hodor-ortali-wolff-2026-atlas-thickness?version=1) — 2027-01-01
+- [A sharper asymptotic for Benaoum's h-Fibonacci numbers in Mathar's recurrence conjecture](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mathar-2011-a165433-recurrence?version=5) — 2027-01-01
+- [Cross-ratios for the Ceva coefficient: an answer to Karpenkov and Schulze](https://mathesis-omega-research.apps.chrono-ai.fun/papers/karpenkov-schulze-2026-ceva-cross-ratios?version=1) — 2026-12-31
+- [Packed arithmetic re-encoding of the parsimagma finite magma tables](https://mathesis-omega-research.apps.chrono-ai.fun/papers/perassi-parsimagma-packed-tables-census?version=1) — 2026-12-31
+- [Sharp blow-up thresholds for balanced double stars in Khamseh and Safareh’s Problem 9.2 extending the SolvedMath argument of OpenAI ChatGPT for linear excess](https://mathesis-omega-research.apps.chrono-ai.fun/papers/khamseh-safareh-2026-problem-9-2-linear-excess?version=1) — 2026-12-31
+- [A divisor test for cyclic progressions after Google DeepMind's Gemini 4 refutation of Liber's Conjecture 5.1](https://mathesis-omega-research.apps.chrono-ai.fun/papers/liber-cyclic-progression-gcd?version=1) — 2026-12-31
+- [Quartic height bounds for Mehat’s Problem 9.2 on distinct products](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mehat-2026-problem-92-orthogonality-products?version=7) — 2026-12-31
+- [Sharp orders for Hardin's two-defect recurrences on five-, six- and seven-row strips with horizontal and antidiagonal bonds](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hardin229698?version=4) — 2026-12-31
+- [Optimal three-action count matrices for Goto and Sano’s all-rebel game on four equal parts of size at least four](https://mathesis-omega-research.apps.chrono-ai.fun/papers/goto-sano-four-part-all-rebel?version=1) — 2026-12-31
+- [Extending the failure of the Beatty–Stilck França triangle inequality to orders between one and two for trace distance](https://mathesis-omega-research.apps.chrono-ai.fun/papers/beatty-stilck-franca-2024-coupling-wasserstein-triangle?version=4) — 2026-12-31
 
 [Full catalog](https://github.com/the-omega-institute/mathesis-catalog) · [Formalization repository](https://github.com/the-omega-institute/mathesis-formalization) · [Mathesis site](https://mathesis-omega-research.apps.chrono-ai.fun) · [Formalization directory](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations)
